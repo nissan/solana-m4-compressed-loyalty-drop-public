@@ -1,0 +1,21 @@
+{
+  "name": "Loyalty Drop",
+  "symbol": "",
+  "description": "A membership card from The Solana Deeds #9, a devnet demonstration of a compressed loyalty drop. It has no monetary value. The picture is AI-generated.",
+  "image": "https://raw.githubusercontent.com/nissan/solana-m4-compressed-loyalty-drop-public/main/metadata/loyalty-drop.png",
+  "external_url": "https://github.com/nissan/solana-m4-compressed-loyalty-drop-public",
+  "attributes": [
+    { "trait_type": "Series", "value": "The Solana Deeds" },
+    { "trait_type": "Deed", "value": "9" },
+    { "trait_type": "Network", "value": "devnet" }
+  ],
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/nissan/solana-m4-compressed-loyalty-drop-public/main/metadata/loyalty-drop.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
