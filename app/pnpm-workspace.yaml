@@ -1,0 +1,20 @@
+# This repository pins Node 22 (mise.toml) and refuses anything else.
+engineStrict: true
+# No dependency's install script is needed: the two below are optional native
+# speed-ups for the websocket library under @solana/web3.js.
+allowBuilds:
+  bufferutil: false
+  esbuild: false
+  utf-8-validate: false
+# Advisories in packages Umi's RPC layer brings in through @solana/web3.js 1.x.
+# bn.js: GHSA-378v-28hj-76wf. jayson 4 depends on stream-json 1.x
+# (GHSA-528h-pc64-c93x, GHSA-hqr4-qq8f-hg3x, GHSA-mjw6-4jj6-33hc) and uuid 8
+# (GHSA-w5hq-g745-h8pq); jayson 5 depends on neither.
+overrides:
+  "bn.js@<4.12.3": "4.12.3"
+  "jayson@<5.0.0": "5.0.0"
+# UI SDK ships its agent skill inside the package. Approved on the owner's
+# instruction to activate it: pnpm links it into app/.claude/skills at install.
+permissions:
+  '@ui-sdk/core':
+    skills: true

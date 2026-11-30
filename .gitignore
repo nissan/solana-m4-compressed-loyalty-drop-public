@@ -1,0 +1,21 @@
+node_modules/
+# pnpm links approved package skills here at install
+app/.claude/
+.env
+.env.*
+!.env.example
+.DS_Store
+dist/
+build/
+target/
+.anchor/
+test-ledger/
+*.log
+__pycache__/
+*.pyc
+# keypairs and wallets never belong in the repository
+*-keypair.json
+*keypair*.json
+id.json
+*.pem
+*.key

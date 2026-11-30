@@ -1,0 +1,16 @@
+{
+  "cluster": "devnet",
+  "genesisHash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "date": "2026-11-26 (UTC)",
+  "sourceCommit": "e88d2f7485fe508b1486ebcbad5ee669995b2f22",
+  "collection": "36tuzMskHxP1TaRYvoh2kgnYD1CM5tSZLazMKFYU6ZS5",
+  "tree": "C2Kpdrs97gwCXDB8Q8X7cn4T8NpxZP4pVgCBsb7jyRJX",
+  "payer": "2za3S3W1c8NDvXs2zGpzgG9FZgHqbbsHxcZyfMgvn6t3",
+  "name": "Loyalty Drop",
+  "uri": "https://example.com/loyalty-drop.json",
+  "addressSeed": "loyalty-drop-deed-9",
+  "addressCount": 10000,
+  "listSha256": "f0012192ad85f5f2c6bf64d179b612bb3de767e812743f2d8d1e90b7a050b87e",
+  "createCollection": "4XjmJCooqi6RPqqQRLKW4BA2CnwqUX6JZMYE47kfHaPJM5dZPQgvXCoPY1jxygE7uagPYNfb7tWvHzeoHEnnbDpn",
+  "createTree": "47LfrU1noXEgJrr73KfJ5JQzAwp3eVjroCwdwhFMarn2gRT9DRFHMZvS8dsuhTF1nmUyTSGdqQn5Zxdi488v3mMQ"
+}

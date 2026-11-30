@@ -1,0 +1,11 @@
+# The scanner's own rules, plus one exception.
+[extend]
+useDefault = true
+
+# Two test files check that an RPC address and its key are removed from printed
+# text, and need something key-shaped to remove. The exception is this exact
+# made-up value and nothing else: any other key in those files is still found.
+[[allowlists]]
+description = "the made-up key in the redaction tests"
+regexTarget = "match"
+regexes = ['''^api-key=0123456789abcdef\b''']
