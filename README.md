@@ -4,6 +4,8 @@ One script that gives a membership card (a compressed NFT) to a list of wallets 
 
 This is Deed #9 of The Solana Deeds, a series of one-day learning builds.
 
+It has a [write-up](https://reddi.tech/blog/solana-m4-compressed-loyalty-drop) and a demo in two parts: [the free way](https://youtu.be/-xl9bsRquUk), about five minutes, and [what the fee buys](https://youtu.be/U9xg5p3yiE4), about six.
+
 ## What is here
 
 | Path | What it is |
